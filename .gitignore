@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────
+# Raw & intermediate data — NEVER commit (restricted patient data)
+# ─────────────────────────────────────────────────────────────
+*.csv
+*.tsv
+*.txt
+!requirements.txt
+!data/README.md
+*.xlsx
+*.h5
+*.h5ad
+*.parquet
+*.feather
+*.RData
+*.rds
+data/*
+!data/README.md
+
+# Model artifacts / large outputs (regenerable)
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.npy
+*.npz
+
+# ─────────────────────────────────────────────────────────────
+# Jupyter / Python
+# ─────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.python-version
+
+# ─────────────────────────────────────────────────────────────
+# OS / editor cruft
+# ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

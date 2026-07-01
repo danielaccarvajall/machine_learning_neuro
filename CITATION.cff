@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this analysis, please cite it as below."
+title: "Neuroblastoma ML — Transcriptomic Platform Comparison for Clinical Outcome Prediction"
+abstract: >-
+  A machine-learning comparison of RNA-seq and microarray gene-expression data
+  for predicting clinical outcomes (death, high-risk status, progression, and
+  INSS stage) in neuroblastoma, with LASSO feature selection, Random Forest,
+  SVM, and SHAP-based interpretability.
+authors:
+  - name: "danielaccarvajall"
+version: "1.0.0"
+date-released: "2025-03-26"
+license: MIT
+repository-code: "https://github.com/danielaccarvajall/neuroblastoma-ml"
+keywords:
+  - bioinformatics
+  - machine learning
+  - neuroblastoma
+  - RNA-seq
+  - microarray
+  - biomarker discovery
+  - SHAP
